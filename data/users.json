@@ -23,7 +23,7 @@
     "email": "admin@glx.local",
     "phone": "03001234567",
     "passwordHash": "$2b$12$5ys1Tf0ZCG9jwIlKpZTBRezlBZ1GJQowV660LhCpzixdf1CRLjZn6",
-    "role": "user",
+    "role": "admin",
     "emailVerified": false,
     "phoneVerified": false,
     "profilePhoto": null,
