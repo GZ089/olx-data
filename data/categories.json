@@ -1,1 +1,190 @@
-[]
+[
+  {
+    "slug": "mobiles",
+    "name": "Mobile Phones",
+    "icon": "📱",
+    "subcategories": [
+      {
+        "slug": "iphone",
+        "name": "iPhone"
+      },
+      {
+        "slug": "samsung",
+        "name": "Samsung"
+      },
+      {
+        "slug": "infinix",
+        "name": "Infinix"
+      },
+      {
+        "slug": "tecno",
+        "name": "Tecno"
+      },
+      {
+        "slug": "other-mobile",
+        "name": "Other"
+      }
+    ]
+  },
+  {
+    "slug": "electronics",
+    "name": "Electronics",
+    "icon": "💻",
+    "subcategories": [
+      {
+        "slug": "laptops",
+        "name": "Laptops"
+      },
+      {
+        "slug": "tv",
+        "name": "TV & Video"
+      },
+      {
+        "slug": "cameras",
+        "name": "Cameras"
+      },
+      {
+        "slug": "audio",
+        "name": "Audio"
+      },
+      {
+        "slug": "other-electronics",
+        "name": "Other"
+      }
+    ]
+  },
+  {
+    "slug": "vehicles",
+    "name": "Vehicles",
+    "icon": "🚗",
+    "subcategories": [
+      {
+        "slug": "cars",
+        "name": "Cars"
+      },
+      {
+        "slug": "bikes",
+        "name": "Motorcycles"
+      },
+      {
+        "slug": "parts",
+        "name": "Spare Parts"
+      },
+      {
+        "slug": "other-vehicles",
+        "name": "Other"
+      }
+    ]
+  },
+  {
+    "slug": "property",
+    "name": "Property",
+    "icon": "🏠",
+    "subcategories": [
+      {
+        "slug": "apartments",
+        "name": "Apartments"
+      },
+      {
+        "slug": "houses",
+        "name": "Houses"
+      },
+      {
+        "slug": "plots",
+        "name": "Plots"
+      },
+      {
+        "slug": "commercial",
+        "name": "Commercial"
+      }
+    ]
+  },
+  {
+    "slug": "furniture",
+    "name": "Furniture",
+    "icon": "🪑",
+    "subcategories": [
+      {
+        "slug": "sofa",
+        "name": "Sofas & Chairs"
+      },
+      {
+        "slug": "beds",
+        "name": "Beds"
+      },
+      {
+        "slug": "tables",
+        "name": "Tables"
+      },
+      {
+        "slug": "home-decor",
+        "name": "Home Decor"
+      }
+    ]
+  },
+  {
+    "slug": "fashion",
+    "name": "Fashion",
+    "icon": "👕",
+    "subcategories": [
+      {
+        "slug": "clothing",
+        "name": "Clothing"
+      },
+      {
+        "slug": "shoes",
+        "name": "Shoes"
+      },
+      {
+        "slug": "watches",
+        "name": "Watches"
+      },
+      {
+        "slug": "accessories",
+        "name": "Accessories"
+      }
+    ]
+  },
+  {
+    "slug": "jobs",
+    "name": "Jobs",
+    "icon": "💼",
+    "subcategories": [
+      {
+        "slug": "full-time",
+        "name": "Full Time"
+      },
+      {
+        "slug": "part-time",
+        "name": "Part Time"
+      },
+      {
+        "slug": "freelance",
+        "name": "Freelance"
+      }
+    ]
+  },
+  {
+    "slug": "services",
+    "name": "Services",
+    "icon": "🔧",
+    "subcategories": [
+      {
+        "slug": "repair",
+        "name": "Repair"
+      },
+      {
+        "slug": "tuition",
+        "name": "Tuition"
+      },
+      {
+        "slug": "transport",
+        "name": "Transport"
+      },
+      {
+        "slug": "other-services",
+        "name": "Other"
+      }
+    ]
+  }
+]
