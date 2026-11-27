@@ -1,1 +1,28 @@
-[]
+[
+  {
+    "id": "0c366ded-b420-4747-ad3f-6822ee13513d",
+    "title": "iPhone 13 Pro Max 256GB PTA Approved",
+    "description": "Excellent condition, boxed with all accessories. No scratches, battery health 92%. Serious buyers only.",
+    "price": 175000,
+    "category": "mobiles",
+    "subcategory": "iphone",
+    "condition": "used",
+    "sellerType": "individual",
+    "images": [
+      "/data/images/placeholder.jpg"
+    ],
+    "location": {
+      "country": "Pakistan",
+      "province": "Punjab",
+      "city": "Lahore"
+    },
+    "contactPhone": "03001234567",
+    "brand": "Apple",
+    "sellerId": "185002cd-4628-40e8-b2fc-0f848277e549",
+    "status": "pending",
+    "views": 0,
+    "createdAt": "2026-11-27T14:07:48.874Z",
+    "updatedAt": "2026-11-27T14:07:48.874Z",
+    "expiresAt": "2026-12-27T14:07:48.874Z"
+  }
+]
