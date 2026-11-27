@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "e196ac2e-3e50-48a2-b03b-81786b9b88fc",
+    "name": "Test User",
+    "email": "test-1795787999419@glx.local",
+    "phone": "03787999419",
+    "passwordHash": "$2b$12$8z9mNU6JJAygeSTRnn4.9.PUGCxRL2sUm1t8Z2XHBXtbvbleFV0Ra",
+    "role": "user",
+    "emailVerified": false,
+    "phoneVerified": false,
+    "profilePhoto": null,
+    "location": null,
+    "createdAt": "2026-11-27T14:00:00.683Z",
+    "status": "active",
+    "emailOtp": "267485",
+    "phoneOtp": "194372",
+    "emailOtpExpiresAt": "2026-11-27T14:15:00.683Z",
+    "phoneOtpExpiresAt": "2026-11-27T14:15:00.683Z"
+  }
+]
