@@ -39,6 +39,9 @@
     "emailOtpExpiresAt": "2026-11-27T14:19:03.648Z",
     "phoneOtpExpiresAt": "2026-11-27T14:19:03.648Z",
     "bio": "This is my BIo",
-    "profileUpdatedAt": "2026-11-28T01:41:22.765Z"
+    "profileUpdatedAt": "2026-11-28T01:41:22.765Z",
+    "favorites": [
+      "0c366ded-b420-4747-ad3f-6822ee13513d"
+    ]
   }
 ]
