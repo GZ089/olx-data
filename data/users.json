@@ -19,20 +19,26 @@
   },
   {
     "id": "185002cd-4628-40e8-b2fc-0f848277e549",
-    "name": "Admin",
+    "name": "Gul Zaman",
     "email": "admin@glx.local",
-    "phone": "03001234567",
+    "phone": "03413775100",
     "passwordHash": "$2b$12$5ys1Tf0ZCG9jwIlKpZTBRezlBZ1GJQowV660LhCpzixdf1CRLjZn6",
     "role": "admin",
     "emailVerified": false,
     "phoneVerified": false,
-    "profilePhoto": null,
-    "location": null,
+    "profilePhoto": "/data/images/uploads/47012bcd-6c79-453a-b7fd-e62a455c64e9.jpg",
+    "location": {
+      "country": "Pakistan",
+      "province": "Sindh",
+      "city": "Karachi"
+    },
     "createdAt": "2026-11-27T14:04:03.648Z",
     "status": "active",
     "emailOtp": "876122",
     "phoneOtp": "261601",
     "emailOtpExpiresAt": "2026-11-27T14:19:03.648Z",
-    "phoneOtpExpiresAt": "2026-11-27T14:19:03.648Z"
+    "phoneOtpExpiresAt": "2026-11-27T14:19:03.648Z",
+    "bio": "This is my BIo",
+    "profileUpdatedAt": "2026-11-28T01:41:22.765Z"
   }
 ]
