@@ -50,5 +50,33 @@
     "createdAt": "2026-11-28T01:42:37.231Z",
     "updatedAt": "2026-11-28T06:24:37.376Z",
     "expiresAt": "2026-12-28T01:42:37.231Z"
+  },
+  {
+    "id": "eda90161-98a8-4c29-8dbb-c5b485af1398",
+    "title": "The Screen shot i am going to sell",
+    "description": "Good \nAwesome \nmazedar",
+    "price": 130,
+    "category": "fashion",
+    "subcategory": "watches",
+    "condition": "used",
+    "sellerType": "individual",
+    "images": [
+      "/data/images/uploads/7669612a-9b4a-4b20-9096-50b77347d822.jpg"
+    ],
+    "location": {
+      "country": "Pakistan",
+      "province": "Sindh",
+      "city": "Sukkur",
+      "latitude": 27.6961883,
+      "longitude": 68.8588754
+    },
+    "contactPhone": "03413775100",
+    "brand": "AyeshaMall",
+    "sellerId": "185002cd-4628-40e8-b2fc-0f848277e549",
+    "status": "pending",
+    "views": 0,
+    "createdAt": "2026-11-28T16:44:24.463Z",
+    "updatedAt": "2026-11-28T16:44:24.463Z",
+    "expiresAt": "2026-12-28T16:44:24.463Z"
   }
 ]
