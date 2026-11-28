@@ -24,5 +24,31 @@
     "createdAt": "2026-11-27T14:07:48.874Z",
     "updatedAt": "2026-11-27T14:07:51.760Z",
     "expiresAt": "2026-12-27T14:07:48.874Z"
+  },
+  {
+    "id": "04630217-e05c-4adf-8de8-76877fd9a234",
+    "title": "Brand Name",
+    "description": "Good for the revolutionized the future",
+    "price": 1234,
+    "category": "electronics",
+    "subcategory": "other-electronics",
+    "condition": "used",
+    "sellerType": "individual",
+    "images": [
+      "/data/images/uploads/75d894b2-97e9-4c00-a505-1d4861994e93.jpg"
+    ],
+    "location": {
+      "country": "Pakistan",
+      "province": "Punjab",
+      "city": "Karachi"
+    },
+    "contactPhone": "03413775100",
+    "brand": "Gul Zaman",
+    "sellerId": "185002cd-4628-40e8-b2fc-0f848277e549",
+    "status": "pending",
+    "views": 0,
+    "createdAt": "2026-11-28T01:42:37.231Z",
+    "updatedAt": "2026-11-28T01:42:37.231Z",
+    "expiresAt": "2026-12-28T01:42:37.231Z"
   }
 ]
