@@ -43,5 +43,21 @@
     "favorites": [
       "0c366ded-b420-4747-ad3f-6822ee13513d"
     ]
+  },
+  {
+    "id": "BPwGdpBvMSYe5JxQLhFy47cC1um1",
+    "firebaseUid": "BPwGdpBvMSYe5JxQLhFy47cC1um1",
+    "name": "studywith sir Gul",
+    "email": "studywithsirgul44@gmail.com",
+    "phone": "",
+    "role": "user",
+    "emailVerified": true,
+    "phoneVerified": false,
+    "profilePhoto": null,
+    "location": null,
+    "bio": "",
+    "favorites": [],
+    "status": "active",
+    "createdAt": "2026-11-29T16:20:28.000Z"
   }
 ]
