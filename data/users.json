@@ -47,15 +47,19 @@
   {
     "id": "BPwGdpBvMSYe5JxQLhFy47cC1um1",
     "firebaseUid": "BPwGdpBvMSYe5JxQLhFy47cC1um1",
-    "name": "studywith sir Gul",
+    "name": "Gul Zaman",
     "email": "studywithsirgul44@gmail.com",
-    "phone": "",
+    "phone": "03112629642",
     "role": "user",
     "emailVerified": true,
     "phoneVerified": false,
     "profilePhoto": null,
-    "location": null,
-    "bio": "",
+    "location": {
+      "country": "Pakistan",
+      "province": "sindh",
+      "city": "karachi"
+    },
+    "bio": "I am Runing Ecommerce",
     "favorites": [],
     "status": "active",
     "createdAt": "2026-11-29T16:20:28.000Z"
