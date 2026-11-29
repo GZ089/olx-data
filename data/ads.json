@@ -78,5 +78,33 @@
     "createdAt": "2026-11-28T16:44:24.463Z",
     "updatedAt": "2026-11-28T16:44:24.463Z",
     "expiresAt": "2026-12-28T16:44:24.463Z"
+  },
+  {
+    "id": "e7542772-b20c-4e98-84ce-bdfe08b982e8",
+    "title": "This is my first product",
+    "description": "Please buy from me just Free",
+    "price": 123,
+    "category": "jobs",
+    "subcategory": "freelance",
+    "condition": "used",
+    "sellerType": "dealer",
+    "brand": "AyeshaMall",
+    "contactPhone": "03112629642",
+    "images": [
+      "/data/images/uploads/91dbeea5-d171-432e-9d8c-3edfa58dfcef.jpg"
+    ],
+    "location": {
+      "country": "Pakistan",
+      "province": "Sindh",
+      "city": "karachi",
+      "latitude": null,
+      "longitude": null
+    },
+    "sellerId": "BPwGdpBvMSYe5JxQLhFy47cC1um1",
+    "status": "pending",
+    "views": 0,
+    "createdAt": "2026-11-29T16:24:52.182Z",
+    "updatedAt": "2026-11-29T16:24:52.182Z",
+    "expiresAt": "2026-12-29T16:24:52.182Z"
   }
 ]
